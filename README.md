@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  An independently maintained, open source business intelligence and data visualization platform.
+  An independently maintained, source-available business intelligence and data visualization platform.
 </p>
 
 <p align="center">
@@ -106,4 +106,6 @@ Bug reports, feature proposals, documentation, tests, and focused maintenance ch
 
 ## License
 
-yu-bi is distributed under the [Apache License 2.0](./LICENSE). Upstream attribution and project-origin information are retained in [NOTICE](./NOTICE).
+New original yu-bi contributions, including additions to existing files, use [MIT + No Capture (MITNC-1.1)](./LICENSE) starting with the commit introducing this license. Commercial use is permitted for parties outside the exclusions in Section 2.
+
+The datart code and yu-bi contributions through `2a6703244` remain under the [Apache License 2.0](./LICENSE-APACHE-2.0). Third-party materials retain their own licenses. See [NOTICE](./NOTICE) for attribution.

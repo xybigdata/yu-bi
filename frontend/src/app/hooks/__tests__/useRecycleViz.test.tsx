@@ -45,9 +45,12 @@ describe('useRecycleViz', () => {
     mocks.preflight.mockReset();
   });
 
-  afterEach(() => {
-    message.destroy();
-    Modal.destroyAll();
+  afterEach(async () => {
+    await act(async () => {
+      message.destroy();
+      Modal.destroyAll();
+      await new Promise(resolve => setTimeout(resolve, 0));
+    });
   });
 
   it('单项资源被依赖阻断时展示完整依赖详情且不执行移动', async () => {

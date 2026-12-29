@@ -2,7 +2,7 @@
 
 ## Repository Role
 
-This repository is an independently maintained open source project.
+This repository is an independently maintained source-available project.
 
 It originated from the original `datart` codebase and is currently maintained as an independent project focused on buildability, security, dependency health, and controlled modernization.
 
