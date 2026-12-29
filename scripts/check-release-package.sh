@@ -39,6 +39,7 @@ require_entry() {
 }
 
 require_entry "LICENSE"
+require_entry "LICENSE-APACHE-2.0"
 require_entry "NOTICE"
 require_entry "bin/yu-bi-server.sh"
 require_entry "bin/h2/yubi.demo.mv.db"

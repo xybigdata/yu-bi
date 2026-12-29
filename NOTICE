@@ -1,6 +1,6 @@
 yu-bi
 
-This repository is an independently maintained open source project published
+This repository is an independently maintained source-available project published
 under the "yu-bi" brand and derived from the original "datart" codebase
 published by running-elephant/datart.
 
@@ -8,12 +8,13 @@ Original upstream project:
 - Repository: running-elephant/datart
 - Original license: Apache License 2.0
 
-This repository continues to distribute upstream-derived code and ongoing
-modifications under the Apache License 2.0. Original copyright and license
-notices that apply to upstream-derived files are retained in the source tree.
+The datart code and yu-bi contributions through 2a6703244 remain under
+Apache License 2.0 (LICENSE-APACHE-2.0). Starting with the commit introducing
+MITNC-1.1, new original yu-bi contributions, including additions to existing
+files, use MITNC-1.1 (LICENSE). Third-party licenses and notices still apply.
 
 Independent maintenance for this repository is currently coordinated by:
 - chencongyu / xybigdata
 
 This NOTICE file is provided for attribution and project-origin clarity. It
-does not modify the terms of the Apache License 2.0.
+does not modify any license terms.

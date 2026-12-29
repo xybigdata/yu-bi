@@ -50,10 +50,16 @@
     <packaging>pom</packaging>
     <version>0.1.0</version>
     <name>yu-bi Parent</name>
-    <description>yu-bi 独立开源项目的父级构建与版本管理模块</description>
+    <description>yu-bi 项目的父级构建与版本管理模块</description>
     <url>https://github.com/xybigdata/yu-bi</url>
 
     <licenses>
+        <license>
+            <name>MIT + No Capture License (MITNC-1.1)</name>
+            <url>https://github.com/xybigdata/yu-bi/blob/main/LICENSE</url>
+            <distribution>repo</distribution>
+            <comments>New original contributions as described in NOTICE</comments>
+        </license>
         <license>
             <name>Apache License, Version 2.0</name>
             <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  独立维护的开源商业智能与数据可视化平台。
+  独立维护、源码可见的商业智能与数据可视化平台。
 </p>
 
 <p align="center">
@@ -106,4 +106,6 @@ npm run build
 
 ## 许可证
 
-yu-bi 使用 [Apache License 2.0](./LICENSE) 发布。上游归属与项目来源信息保留在 [NOTICE](./NOTICE) 中。
+自引入本协议的提交起，yu-bi 新增的原创贡献（包括已有文件中的新增原创部分）采用 [MIT + No Capture（MITNC-1.1）](./LICENSE)。协议允许第 2 条所列排除对象以外的主体商用。
+
+datart 上游代码及截至 `2a6703244` 的 yu-bi 贡献继续适用 [Apache License 2.0](./LICENSE-APACHE-2.0)。第三方材料保留各自的许可证。归属信息见 [NOTICE](./NOTICE)。
